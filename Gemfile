@@ -1,4 +1,9 @@
 source 'https://rubygems.org'
 
-gem 'sinatra', '~> 1.4'
-gem 'killbill-client', '~> 3.2.0'
+gem 'sinatra', '~> 4.0'
+
+gem 'killbill-client', '~> 4.0'
+
+gem 'puma', '~> 6.0'
+
+gem 'stripe', '~> 18.3.1'
